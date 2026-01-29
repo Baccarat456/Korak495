@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "E-commerce Shipping Policy Scraper",
+    "title": "E-commerce Shipping Policy Scraper",
+    "description": "E-commerce Shipping Policy Scraper",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "Gpt-4o-mini"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}
